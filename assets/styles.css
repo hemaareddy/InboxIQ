@@ -1,0 +1,117 @@
+/* InboxIQ - Custom Styles */
+
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* Global */
+html, body, [class*="css"] {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Hide Streamlit branding */
+#MainMenu { visibility: hidden; }
+footer { visibility: hidden; }
+header { visibility: hidden; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: #0d0d1a; }
+::-webkit-scrollbar-thumb { background: #6C63FF44; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #6C63FF88; }
+
+/* Main app background */
+.stApp {
+    background: #050510;
+}
+
+/* Sidebar */
+.css-1d391kg {
+    background: #0a0a1f !important;
+    border-right: 1px solid #222244;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(135deg, #6C63FF, #5B52EE);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-family: 'Space Grotesk', sans-serif;
+    transition: all 0.2s;
+}
+
+.stButton > button:hover {
+    background: linear-gradient(135deg, #7C73FF, #6B62FE);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(108, 99, 255, 0.4);
+}
+
+/* Input fields */
+.stTextInput > div > div > input,
+.stNumberInput > div > div > input {
+    background: #0d0d1a;
+    border: 1px solid #222244;
+    color: #e0e0ff;
+    border-radius: 8px;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+.stTextInput > div > div > input:focus,
+.stNumberInput > div > div > input:focus {
+    border-color: #6C63FF;
+    box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.2);
+}
+
+/* Select box */
+.stSelectbox > div > div {
+    background: #0d0d1a;
+    border: 1px solid #222244;
+    color: #e0e0ff;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    background: #0a0a1f;
+    border-radius: 10px;
+    padding: 4px;
+    gap: 4px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    color: #9090bb;
+    background: transparent;
+    border-radius: 8px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 500;
+}
+
+.stTabs [aria-selected="true"] {
+    background: #6C63FF !important;
+    color: white !important;
+}
+
+/* Info/Warning/Error boxes */
+.stAlert {
+    border-radius: 10px;
+    border-left-width: 4px;
+}
+
+/* Expander */
+.streamlit-expanderHeader {
+    background: #0d0d1a;
+    border: 1px solid #222244;
+    border-radius: 10px;
+    color: #e0e0ff;
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+/* Monospace for code-like elements */
+code {
+    font-family: 'JetBrains Mono', monospace;
+    background: #1a1a2e;
+    color: #6C63FF;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.85em;
+}
